@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abdul Basit Andrabi portfolio</title>
+<meta name="claude:search" content="Portfolio website of Abdul Basit Andrabi, a semiconductor device physicist who builds software with AI coding tools. It presents the CEISIM device simulator, the Charter stock screening app and several live web tools, with features and screenshots. The first screen is a very pale blue p–n junction band diagram with a bias slider to drag.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Abdul Basit Andrabi builds simulators, web apps and websites with AI coding tools, and checks them like a physicist. Projects: CEISIM, Charter, Fermi, Nyquist.">
+<meta property="og:title" content="Abdul Basit Andrabi: portfolio">
+<meta property="og:description" content="Simulators, web apps and websites built with AI coding tools and checked like a physicist.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrabibasit.github.io/">
+<meta property="og:image" content="https://andrabibasit.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23d3e3f6'/%3E%3Cpath d='M4 9h8c6 0 4 8 10 8h6' stroke='%230d1330' stroke-width='3' fill='none'/%3E%3Cpath d='M4 16h8c6 0 4 8 10 8h6' stroke='%23ff8a9b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0e22);--ink:light-dark(#0d1330,#eef0fb);--mut:light-dark(#4b5170,#b3b9d6);--line:light-dark(#d5d8e6,#2b3158);--blue:light-dark(#f2f6fc,#11173a);--link:light-dark(#1736c9,#9db0ff);--night:#0d1330;--hole:#ff8a9b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,4.4vw,52px)}
+h2{font-size:clamp(32px,4vw,46px)}
+h3{font-size:21px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--hole);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(44px,6vw,88px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.blue{background:var(--blue);color:#fff}.night{background:var(--night);color:#eef0fb}
+.blue,.night{--link:#fff;--mut:#d3daff;--line:#ffffff3d}
+.blue ::selection{background:var(--hole);color:var(--night)}
+
+header{padding:0 max(5vw,18px) clamp(28px,4vw,56px)}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;align-items:center;padding-block:10px;margin-bottom:clamp(16px,3.4vw,48px)}
+nav b{margin-right:auto;font-size:18px}
+nav a{color:#fff;text-decoration:none;padding:10px 0;min-height:44px}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero p{margin-top:20px;font-size:19px;color:#e9e9ec}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px;text-decoration:none;font-weight:700}
+.cta a:first-child{background:#fff;color:var(--blue)}.cta a+a{border:2px solid #fff;color:#fff}
+.cta a:hover{background:var(--hole);color:var(--night);border-color:var(--hole)}
+figure{margin:0}
+#band{display:block;width:100%;height:clamp(290px,34vw,430px);overflow:visible}
+#band text{fill:#fff;font:500 15px "Schibsted Grotesk",system-ui,sans-serif}
+#band .s{font-size:14px;fill:#d2d3d8}
+.blue{--mut:#d2d3d8}
+.bias{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;margin-top:6px}
+.bias output{font-weight:700;font-variant-numeric:tabular-nums;width:4.6em;text-align:right}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;background:none;margin:0;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:#ffffff80;border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:#ffffff80;border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-11px;border-radius:50%;background:var(--hole);border:3px solid #fff}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--hole);border:3px solid #fff}
+figcaption{font-size:14px;line-height:1.45;color:var(--mut);margin-top:8px}
+
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(26px,3vw,40px)}
+.top p{font-size:19px;line-height:1.5}
+.top small{display:block;font-size:18px;color:var(--mut);margin-top:10px}
+.shots{display:flex;flex-wrap:wrap;gap:30px 22px}
+.shots figure{flex:var(--r,1) 1 0}.shots figure.wide{flex:1 0 100%}
+.shots button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:none;cursor:zoom-in;transition:border-color .2s}
+.shots button:hover{border-color:var(--hole)}
+.shots img{display:block;width:100%;height:auto}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,3.4vw,52px);margin:clamp(32px,4vw,54px) 0 0;padding:0;list-style:none}
+.feat h3{margin-bottom:6px}.feat p{color:var(--mut);font-size:16px}
+.fix{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:26px clamp(24px,4vw,64px);margin-top:clamp(34px,4vw,56px);padding-top:26px;border-top:2px solid currentColor}
+.fix h3{margin-bottom:8px}.fix p+p{margin-top:12px}
+.facts{margin:0;font-size:16px}.facts div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mut)}.facts dd{margin:0}
+
+.live{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(34px,4vw,56px) clamp(24px,3.4vw,48px);margin-top:36px}
+.live .pic{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;aspect-ratio:16/9.4;background:#fff}
+.live img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.live h3{margin:16px 0 6px}.live p{color:var(--mut);font-size:16px}
+.live .go{display:inline-block;padding:10px 0;font-weight:700}
+.also{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);max-width:none}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px clamp(20px,3vw,44px);margin:34px 0 0;padding:0;list-style:none}
+.steps li{border-top:3px solid var(--hole);padding-top:14px}
+.steps p{color:#e9e9ec;font-size:16px;margin-top:6px}
+
+.bg{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.bg img{width:100%;height:auto;border-radius:8px;background:#fff;display:block}
+.bg h2{margin-bottom:16px}
+.bg .facts{margin-top:24px}.bg .facts div{grid-template-columns:8.5em minmax(0,1fr)}
+footer .row{display:flex;flex-wrap:wrap;gap:6px 32px;margin-top:22px;font-size:19px}
+footer .row a{font-weight:700;padding:8px 0}
+footer small{display:block;margin-top:34px;font-size:14px;color:var(--mut)}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:#060919e6}
+dialog img{display:block;max-width:96vw;max-height:86vh;border-radius:6px;background:#fff}
+dialog button{display:block;margin:0 0 10px auto;min-height:44px;padding:0 18px;border:0;border-radius:6px;background:#fff;color:var(--night);font:700 16px inherit;font-family:inherit;cursor:pointer}
+@media(max-width:860px){
+.hero,.top,.fix{grid-template-columns:minmax(0,1fr)}.feat,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+nav b{width:100%}nav{gap:0 clamp(10px,3.2vw,20px)}nav a{font-size:15px}
+.hero p,.top p{font-size:18px}
+.shots{display:block}.shots figure+figure{margin-top:26px}
+.feat,.steps,.live,.bg{grid-template-columns:minmax(0,1fr)}.bg img{max-width:220px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* quiet panels: one small step away from the page background, in light and dark */
+.blue{color:var(--ink);--link:var(--ink);--mut:light-dark(#4b5170,#b3b9d6);--line:light-dark(#d5d8e6,#2b3158);--hole:light-dark(#c2405c,#ff8a9b)}
+.blue nav a{color:var(--ink)}
+.blue .hero p,.blue .steps p{color:var(--mut)}
+.blue ::selection{color:var(--bg)}
+.blue .cta a:first-child{background:var(--ink);color:var(--bg)}.blue .cta a+a{border-color:var(--ink);color:var(--ink)}
+.blue .cta a:hover{background:var(--hole);color:var(--bg);border-color:var(--hole)}
+#band text{fill:var(--ink)}#band .s{fill:var(--mut)}
+#band stop{stop-color:var(--ink)}
+#band [stroke="#fff"]{stroke:var(--ink)}#band [stroke="#ff8a9b"]{stroke:var(--hole)}
+input[type=range]::-webkit-slider-runnable-track{background:var(--mut)}
+input[type=range]::-moz-range-track{background:var(--mut)}
+</style>
+</head>
+<body>
+<header class="blue"><div class="in">
+<nav aria-label="Main"><b>Abdul Basit Andrabi</b><a href="#ceisim">CEISIM</a><a href="#charter">Charter</a><a href="#live">Live sites</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div>
+<h1>I build software with AI and check it like a physicist</h1>
+<p>I’m a semiconductor device physicist in Srinagar, India. I direct AI coding tools to build simulators, web apps and websites, then test the results against theory, reference software and real data.</p>
+<div class="cta"><a href="#ceisim">See the projects</a><a href="#contact">Get in touch</a></div>
+</div>
+<figure>
+<svg id="band" role="img" aria-label="Energy band diagram of a silicon p–n junction at the chosen bias"></svg>
+<div class="bias"><label for="v">Bias</label><input id="v" type="range" min="-1.5" max="0.6" step="0.05" value="-0.6"><output id="vo" for="v">−0.60 V</output></div>
+<figcaption>Drag the bias. Silicon p–n junction at 300 K, 10¹⁶ cm⁻³ doping on both sides, in the depletion approximation. <span id="w"></span></figcaption>
+</figure>
+</div>
+</div></header>
+
+<main>
+<section class="band" id="ceisim"><div class="in">
+<div class="top"><div><h2>CEISIM</h2><small>A semiconductor device simulator</small></div>
+<p>CEISIM calculates how a semiconductor device responds to voltage, light, temperature and time, in one, two or three dimensions. It handles diodes, MOSFETs, solar cells and LEDs, and focuses on devices where mobile ions, traps and contact barriers decide what is measured.</p></div>
+<div class="shots" data-shots="ceisim"></div>
+<ul class="feat">
+<li><h3>1D, 2D and 3D devices</h3><p>Layer stacks, cross-sections and full 3D structures, including films with grains and grain boundaries.</p></li>
+<li><h3>Traps and mobile ions</h3><p>Electron and hole transport coupled to traps and moving ions, so slow effects such as hysteresis can be studied.</p></li>
+<li><h3>Contacts and breakdown</h3><p>Ohmic, Schottky and gate contacts with image-force lowering and tunnelling. Avalanche and band-to-band tunnelling.</p></li>
+<li><h3>Light and heat</h3><p>Thin-film optics, light emission, self-heating, and field-driven ion creation for memory devices.</p></li>
+<li><h3>The measurements a lab runs</h3><p>I–V, C–V, impedance, transients, pulse tests, quantum efficiency and temperature sweeps.</p></li>
+<li><h3>CEISIM Studio</h3><p>A device form with 3D models you can turn, and 2D and 3D maps that play back through a run.</p></li>
+<li><h3>A library to start from</h3><p>About 30 materials and more than 60 example devices, and an early converter for Sentaurus and Silvaco Atlas input files.</p></li>
+<li><h3>Sweeps and fitting</h3><p>Sweep any parameter, compare the runs, and fit the model to measured data.</p></li>
+<li><h3>An AI assistant inside</h3><p>Describe a device in plain words, and the assistant prepares the device file. There is a phone version too.</p></li>
+</ul>
+<div class="fix"><div><h3>A problem solved</h3>
+<p>In one test, the simulated current stayed the same when the mobile-ion density was raised 1000 times. The AI accepted this and built a theory in which the effect cancels out.</p>
+<p>I objected on physical grounds. More ions at the contact bend the bands more and lower the injection barrier, so the current must rise. The check found that the solver was accepting solutions that ignored the ions’ charge.</p>
+<p>After the fix, the current rose about 800 times over the same range. The solver now checks the charge balance before it accepts a solution.</p></div>
+<dl class="facts">
+<div><dt>Built with</dt><dd>Python, FastAPI, JavaScript, Claude Code</dd></div>
+<div><dt>Checked by</dt><dd>Matched runs in Synopsys Sentaurus (within a few per cent), textbook limits, and over 170 automated test files</dd></div>
+<div><dt>Author</dt><dd>Abdul Basit Andrabi</dd></div>
+<div><dt>Code</dt><dd>Private. I can show it running on a call.</dd></div>
+</dl></div>
+</div></section>
+
+<section class="band night" id="charter"><div class="in">
+<div class="top"><div><h2>Charter</h2><small>A charting and screening app for Indian stocks</small></div>
+<p>Charter is a charting and screening app I built for stocks on India’s National Stock Exchange. It finds chart patterns, narrows the whole market to a short list, and tests its own signals against history. It runs on my laptop, with a Mac app and a phone app.</p></div>
+<div class="shots" data-shots="charter"></div>
+<ul class="feat">
+<li><h3>Charts that explain themselves</h3><p>Six timeframes from monthly to five minutes, drawing tools, and the detected base, pivot and stop marked on the chart.</p></li>
+<li><h3>Nine pattern detectors</h3><p>VCP, cup with handle, flat base, double bottom, flag and others, found automatically.</p></li>
+<li><h3>About 35 ready screens</h3><p>Plus a custom screener. A funnel shows how many stocks pass each condition and which ones just missed.</p></li>
+<li><h3>Signals tested on history</h3><p>Past signals appear on the chart with how they turned out, and each screen carries a label for how it really measured.</p></li>
+<li><h3>Ranked candidates</h3><p>Stocks that pass Mark Minervini’s Trend Template, ranked by setup and fundamentals, with a checklist before any trade.</p></li>
+<li><h3>Many charts at once</h3><p>Grid views for watchlists, screens, sectors, industries and themes.</p></li>
+<li><h3>Sector and market view</h3><p>About 1,400 stocks grouped by sector, 85 ETFs, 77 index charts and the breadth of the whole market.</p></li>
+<li><h3>Alerts from a drawn line</h3><p>Draw a line on a chart and the app checks it every five minutes in market hours, then notifies me.</p></li>
+<li><h3>Plans and notes</h3><p>A position-size calculator, a trade journal, and an AI assistant that writes notes on a company’s business, results and news.</p></li>
+</ul>
+<div class="fix"><div><h3>A problem solved</h3>
+<p>The AI plotted historical prices exactly as they came, without adjusting for stock splits. A split could then look like a sudden crash, which misleads anyone reading the chart. I caught it and had the price history adjusted.</p>
+<p>The filters shorten the list; they don’t predict prices. I’m still improving how closely the VCP filter matches what the eye sees on the chart.</p></div>
+<dl class="facts">
+<div><dt>Built with</dt><dd>Python, FastAPI, SQLite, JavaScript, Lightweight Charts, Electron, Claude Code</dd></div>
+<div><dt>Checked by</dt><dd>Over 680 automated tests, and speed measured before and after each new feature</dd></div>
+<div><dt>Code</dt><dd>Private. I can show it running on a call.</dd></div>
+</dl></div>
+</div></section>
+
+<section class="band" id="live"><div class="in">
+<h2>Live sites you can open now</h2>
+<div class="live" id="cards"></div>
+<p class="also">I also built an AI workflow that cleans up sound recordings.</p>
+</div></section>
+
+<section class="band blue" id="work"><div class="in">
+<h2>How I work with AI</h2>
+<ul class="steps">
+<li><h3>Set the goal</h3><p>I decide what the tool should do and how its results must behave. In CEISIM, the physics has to make sense first.</p></li>
+<li><h3>Let the agent build</h3><p>Claude Code writes the code. I steer it, and leave out features that don’t add real value.</p></li>
+<li><h3>Doubt the output</h3><p>I compare results with known answers. When an idea looks right but makes no sense in device physics, I push back until the cause is found.</p></li>
+<li><h3>Keep the test</h3><p>Both main projects carry large sets of automated tests, so a change that breaks something shows up.</p></li>
+</ul>
+</div></section>
+
+<section class="band" id="about"><div class="in bg">
+<img src="img/basit.webp" width="520" height="573" loading="lazy" alt="Abdul Basit Andrabi">
+<div><h2>About me</h2>
+<p>I did my PhD in Electronics and Electrical Engineering at IIT Guwahati. My research is on traps and mobile ions in halide perovskite devices. I work remotely from Srinagar.</p>
+<dl class="facts">
+<div><dt>Education</dt><dd>PhD, IIT Guwahati. B.Tech, Electronics and Communication Engineering, NIT Srinagar</dd></div>
+<div><dt>Software</dt><dd>Claude Code, Python, FastAPI, GitHub, GitLab</dd></div>
+<div><dt>Simulation</dt><dd>Synopsys Sentaurus TCAD, COMSOL Multiphysics, Ansys Lumerical, Silvaco</dd></div>
+<div><dt>Writing</dt><dd>Editing of research papers, and reviews for the Journal of Applied Physics and Physical Review B</dd></div>
+<div><dt>Papers</dt><dd><a href="https://doi.org/10.1016/j.solener.2023.112020">Trap distribution in perovskite films</a>, Solar Energy, first author. <a href="https://doi.org/10.1109/IFETC53656.2022.9948530">Ionic defects in a perovskite memristor</a>, IEEE IFETC, joint first author</dd></div>
+<div><dt>Patent</dt><dd>One application filed</dd></div>
+<div><dt>Languages</dt><dd>English (advanced), Urdu and Kashmiri (native), Hindi (spoken)</dd></div>
+</dl></div>
+</div></section>
+</main>
+
+<footer class="band night" id="contact"><div class="in">
+<h2>Have something to build or check?</h2>
+<p style="margin-top:14px">I’m open to remote work on AI-built software, websites and device simulation. Write to me by email or on LinkedIn.</p>
+<div class="row"><a href="mailto:basit.ece@gmail.com">basit.ece@gmail.com</a><a href="https://www.linkedin.com/in/andrabibasit">LinkedIn</a><a href="https://scholar.google.com/citations?user=uiO_8fkAAAAJ">Google Scholar</a></div>
+<small>This site was built with Claude and reviewed by me.</small>
+</div></footer>
+
+<dialog id="zoom" aria-label="Larger screenshot"><button type="button">Close</button><img alt=""></dialog>
+
+<script>
+{
+// Screenshots
+const shots={
+ceisim:[
+{wide:1,src:'ceisim-3d-ions',small:1,w:1920,h:1320,cap:'The ion map of a 3D oxide memory cell during a voltage scan. One column has filled with vacancies.'},
+{src:'ceisim-3d-device',small:1,w:1920,h:1320,cap:'Setting up that cell: the form on the left, the 3D view on the right.'},
+{src:'ceisim-2d-grains',small:1,w:1920,h:1320,cap:'Current in a 2D polycrystalline perovskite cell, denser along the grain boundaries.'}],
+charter:[
+{wide:1,src:'charter-chart',w:1920,h:1200,cap:'A daily chart with the detected flag, its pivot and stop, and past signals with their results.'},
+{src:'charter-screener',w:1920,h:1200,cap:'One screen in the grid view, with the funnel from 1,459 names down to 23.'},
+{src:'charter-ranked',w:1920,h:1200,cap:'Ranked candidates with pattern, pivot, distance and risk.'}]};
+const $=s=>document.querySelector(s);
+for(const k in shots)$(`[data-shots=${k}]`).innerHTML=shots[k].map(s=>`<figure class="${s.wide?'wide':''}" style="--r:${s.w?(s.w/s.h).toFixed(3):1}"><button type="button" aria-label="Enlarge: ${s.cap}"><picture>${s.small?`<source media="(max-width:600px)" srcset="img/${s.src}-s.webp">`:''}<img src="img/${s.src}.webp" width="${s.w}" height="${s.h}" loading="lazy" alt="${s.cap}"></picture></button><figcaption>${s.cap}</figcaption></figure>`).join('');
+const cards=[
+['Fermi','fermi','https://nsdg-iitg.github.io/fermi/','Band diagrams in the browser. Pick from 39 materials, set thickness, doping and bias, and it solves the device and draws a figure ready for a paper.','Open Fermi'],
+['Nyquist','nyquist','https://nsdg-iitg.github.io/nyquist/','Impedance and C–V analysis. Load measured data, fit an equivalent circuit and read off trap density. The data never leave the browser.','Open Nyquist'],
+['Research group website','group-site','https://nsdg-iitg.github.io/','The site of the Nanoelectronics and Semiconductor Devices Group at IIT Guwahati, with search, a dark theme, a chat assistant and private links for members to edit their own pages.','Open the group site']];
+$('#cards').innerHTML=cards.map(([t,i,u,d,g])=>`<article><a class="pic" href="${u}" tabindex="-1" aria-hidden="true"><img src="img/${i}.webp" loading="lazy" alt=""></a><h3>${t}</h3><p>${d}</p><a class="go" href="${u}">${g}</a></article>`).join('');
+const dlg=$('#zoom');
+document.addEventListener('click',e=>{const b=e.target.closest('.shots button');if(b){const i=b.querySelector('img'),z=dlg.querySelector('img');z.src=i.src;z.alt=i.alt;dlg.showModal()}else if(dlg.open)dlg.close()});
+
+// Si p–n junction, depletion approximation, energies in eV relative to the n-side Fermi level, lengths in nm.
+const kT=.02585,ni=1e10,N=1e16,Eg=1.12,Nc=2.86e19,eps=11.7*8.854e-14,q=1.602e-19;
+const Vbi=kT*Math.log(N*N/(ni*ni)),dn=kT*Math.log(Nc/N),L=1100;
+const svg=$('#band'),v=$('#v');
+const width=V=>Math.sqrt(2*eps*(Vbi-V)/q*(2/N))*1e7;
+const draw=()=>{
+const V=+v.value,W=svg.clientWidth,H=svg.clientHeight,half=width(V)/2,B=Vbi-V;
+const l=8,r=56,X=x=>l+(x+L)/(2*L)*(W-l-r),Y=E=>H-34-(E+1.15)/3.75*(H-52);
+const Ec=x=>dn+(x<=-half?B:x>=half?0:x<0?B-B/2*((x+half)/half)**2:B/2*((half-x)/half)**2);
+const path=f=>{let d='';for(let i=0;i<=160;i++){const x=-L+2*L*i/160;d+=(i?'L':'M')+X(x).toFixed(1)+' '+Y(f(x)).toFixed(1)}return d};
+const ec=path(Ec),ev=path(x=>Ec(x)-Eg);
+svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+svg.innerHTML=`<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".16"/></linearGradient><rect x="${X(-half)}" y="10" width="${X(half)-X(-half)}" height="${H-40}" fill="url(#fade)"/>
+<path d="${ev} L${X(L)} ${H-30} L${X(-L)} ${H-30}Z" fill="#ff8a9b" fill-opacity=".25"/>
+<path d="${ec}" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+<path d="${ev}" fill="none" stroke="#ff8a9b" stroke-width="4" stroke-linejoin="round"/>
+<path d="M${X(-half)} ${Y(0)}H${X(L)}" stroke="#fff" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M${X(-L)} ${Y(-V)}H${X(half)}" stroke="#ff8a9b" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="${X(L)+8}" y="${Y(dn)-2}">E<tspan font-size="11" dy="4">c</tspan></text>
+<text x="${X(L)+8}" y="${Y(0)+13}">E<tspan font-size="11" dy="4">Fn</tspan></text>
+<text x="${X(L)+8}" y="${Y(dn-Eg)+6}">E<tspan font-size="11" dy="4">v</tspan></text>
+<text x="${X(-L)+4}" y="${Y(-V)-7}">E<tspan font-size="11" dy="4">Fp</tspan></text>
+<text class="s" x="${X(-L)}" y="${H-8}">p-type</text><text class="s" x="${X(0)}" y="${H-8}" text-anchor="middle">depletion region</text><text class="s" x="${X(L)}" y="${H-8}" text-anchor="end">n-type</text>`;
+$('#vo').textContent=(V<0?'−':'')+Math.abs(V).toFixed(2)+' V';
+$('#w').textContent=`Depletion width ${Math.round(width(V))} nm.`;
+};
+v.addEventListener('input',draw);
+const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
+</body>
+</html>
